@@ -16,6 +16,6 @@ jobs:
           github-token: ${{ github.token }}
           leetcode-csrf-token: ${{ secrets.LEETCODE_CSRF_TOKEN }}
           leetcode-session: ${{ secrets.LEETCODE_SESSION }}
-          destination-folder: "C:\Users\evzqn\OneDrive\Documents\MiF 2025-2026\Quant Reading\Python Projects\LeetCode Solutions"
+          destination-folder: LeetCode_Solutions
           verbose: true
           commit-header: "[LeetCode Sync]"
